@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+bdc_20*.zip
+bdc_20*/
+bdc_report_*.csv
+data/research_pdfs/
+docs/meeting_philosophy_source/
+
+.DS_Store
+Thumbs.db
+
+node_modules/

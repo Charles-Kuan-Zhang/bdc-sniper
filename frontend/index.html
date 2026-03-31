@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BDC Sniper</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar reveal">
+        <div class="brand">
+          <span class="brand-mark">BDC</span>
+          <div>
+            <p class="eyebrow">Private Credit Risk Map</p>
+            <h1>BDC Sniper</h1>
+          </div>
+        </div>
+        <nav class="nav-links" id="tab-nav" aria-label="Viewer Journey Tabs">
+          <button type="button" class="nav-tab is-active" data-tab="start">Start Here</button>
+          <button type="button" class="nav-tab" data-tab="market-map">Market Map</button>
+          <button type="button" class="nav-tab" data-tab="credit-health">Credit Health</button>
+          <button type="button" class="nav-tab" data-tab="refinance">Refi Path</button>
+          <button type="button" class="nav-tab" data-tab="screen">Screen</button>
+          <button type="button" class="nav-tab" data-tab="explorer">Single Name</button>
+          <button type="button" class="nav-tab" data-tab="framework">Framework</button>
+        </nav>
+      </header>
+
+      <main>
+        <div class="tab-panel is-active" data-tab-panel="start">
+          <section class="hero reveal" id="overview">
+            <div class="hero-copy">
+              <p class="eyebrow">Public BDC Mispricing Workbench</p>
+              <h2>This product should exist only if it can explain whether a BDC discount is deserved.</h2>
+              <p class="hero-text" id="hero-note"></p>
+              <div class="hero-badges">
+                <span class="badge">Crowding</span>
+                <span class="badge">Stress Migration</span>
+                <span class="badge">Discount Interpretation</span>
+              </div>
+            </div>
+            <aside class="hero-panel">
+              <p class="panel-label">Current Product Claim</p>
+              <div class="hero-signal" id="headline-signal"></div>
+              <p class="panel-footnote">If the site only shows quotes, yields, and discounts, it loses. It has to connect market price to private-credit evidence.</p>
+            </aside>
+          </section>
+
+          <section class="definition-grid reveal" id="definition-grid"></section>
+
+          <section class="headline-grid reveal" id="headline-grid"></section>
+
+          <section class="journey-map reveal">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Change Feed</p>
+                <h3>Give the user a reason to come back, not just a dashboard to visit once</h3>
+                <p class="section-lead">This is the first static version of a recurring change surface: what actually moved in crowded sectors, price, and refinancing pressure.</p>
+              </div>
+            </div>
+            <div class="screening-summary-grid" id="change-feed-summary-grid"></div>
+            <div class="change-feed-list" id="change-feed-list"></div>
+            <p class="profile-note" id="change-feed-note"></p>
+          </section>
+
+          <section class="journey-map reveal">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Product Roadmap</p>
+                <h3>These are the five capabilities that make the site worth using</h3>
+                <p class="section-lead">The goal is not a generic BDC website. The goal is a workflow that turns market discounts into credit judgments.</p>
+              </div>
+            </div>
+            <div class="roadmap-grid" id="roadmap-grid"></div>
+          </section>
+
+          <section class="journey-map reveal">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Viewer Journey</p>
+                <h3>Move from market context into underwriteable single-name signals</h3>
+              </div>
+            </div>
+            <div class="journey-grid">
+              <article class="journey-card">
+                <p class="eyebrow">Tab 1</p>
+                <h4>Start Here</h4>
+                <p>Define the dataset, the product purpose, and the few signals that matter enough to frame the rest of the work.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 2</p>
+                <h4>Market Map</h4>
+                <p>Understand which sectors and BDC segments currently hold the bulk of visible private-credit exposure.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 3</p>
+                <h4>Credit Health</h4>
+                <p>Judge earnings quality, documentation quality, and whether stress is already leaking through PIK, non-accrual, or known restructuring cases.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 4</p>
+                <h4>Refi Path</h4>
+                <p>Separate current maturity walls from what later happened to those positions: extension, repricing, replacement, or exit.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 5</p>
+                <h4>Screen</h4>
+                <p>Filter the public BDC universe by discount, peer gap, and visible stress so the viewer knows which names deserve real underwriting time.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 6</p>
+                <h4>Single Name</h4>
+                <p>Take the market signals into one BDC at a time and review concentration, positions, maturity cases, and documentation watchlist hits.</p>
+              </article>
+              <article class="journey-card">
+                <p class="eyebrow">Tab 7</p>
+                <h4>Framework</h4>
+                <p>See the analytical stack behind the product, plus the current limits of the static build and what still needs deeper data.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="journey-map reveal">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Product Rules</p>
+                <h3>These are the design rules implied by the team product philosophy</h3>
+              </div>
+            </div>
+            <div class="philosophy-grid" id="product-philosophy-grid"></div>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="framework">
+          <section class="section reveal" id="architecture">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Framework</p>
+                <h3>The screener only works if the viewer measures the right kinds of risk</h3>
+                <p class="section-lead">Use this tab to understand the analytical stack behind the product before you treat any cheap name as actionable.</p>
+              </div>
+            </div>
+
+            <div class="architecture-grid" id="architecture-grid"></div>
+
+            <div class="screening-card" id="screening-card"></div>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="credit-health">
+          <section class="section reveal" id="earnings">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Credit Health</p>
+                <h3>Start with earnings quality before deciding whether a discount is real or deserved</h3>
+                <p class="section-lead">If income quality is weak, non-accruals are building, or docs are loose, valuation alone is not enough.</p>
+              </div>
+            </div>
+
+            <div class="earnings-summary-grid" id="earnings-summary-grid"></div>
+
+            <div class="earnings-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Highest reported PIK share</h4>
+                  <p>Latest-batch public BDC disclosures</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Share</th>
+                        <th>Basis</th>
+                      </tr>
+                    </thead>
+                    <tbody id="pik-leaders-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Reported non-accrual flags</h4>
+                  <p>Best available latest-batch disclosure by name</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Signal</th>
+                        <th>Basis</th>
+                      </tr>
+                    </thead>
+                    <tbody id="non-accrual-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="profile-note" id="earnings-coverage-note"></p>
+
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Coverage Proxy</p>
+                <h3>Discounted income is not attractive if payout quality depends on PIK-heavy earnings</h3>
+                <p class="section-lead">This first-pass layer compares reported NII against reported distributions, then applies the latest PIK share as a proxy haircut to test ex-PIK coverage.</p>
+              </div>
+            </div>
+
+            <div class="screening-summary-grid" id="dividend-summary-grid"></div>
+
+            <div class="earnings-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Best ex-PIK coverage proxy</h4>
+                  <p>Public BDCs where current payout coverage still looks intact after a PIK haircut</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Cover</th>
+                        <th>Context</th>
+                      </tr>
+                    </thead>
+                    <tbody id="dividend-strong-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Weakest ex-PIK coverage proxy</h4>
+                  <p>Names where reported payout support looks more fragile</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Cover</th>
+                        <th>Context</th>
+                      </tr>
+                    </thead>
+                    <tbody id="dividend-weak-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="profile-note" id="dividend-coverage-note"></p>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="refinance">
+          <section class="section reveal" id="maturity">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Refi Path</p>
+                <h3>Current maturity walls show what needs refinancing soon</h3>
+                <p class="section-lead">This is the near-term pressure view: how much of the portfolio is running toward a wall in the next 12 to 24 months.</p>
+              </div>
+            </div>
+
+            <div class="maturity-summary-grid" id="maturity-summary-grid"></div>
+
+            <div class="maturity-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Highest 12m maturity wall</h4>
+                  <p>Ranked only among names with at least 50% maturity coverage</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>12m Wall</th>
+                        <th>Coverage</th>
+                      </tr>
+                    </thead>
+                    <tbody id="maturity-high12-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Highest 24m maturity wall</h4>
+                  <p>Ranked only among names with at least 50% maturity coverage</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>24m Wall</th>
+                        <th>Coverage</th>
+                      </tr>
+                    </thead>
+                    <tbody id="maturity-high24-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="profile-note" id="maturity-coverage-note"></p>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="refinance">
+          <section class="section reveal" id="rollforward">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Refi Path</p>
+                <h3>Roll-forward history shows whether pressure was extended, repriced, or genuinely cleared</h3>
+                <p class="section-lead">This is the behavior view: whether managers are actually resolving pressure or simply pushing it further out.</p>
+              </div>
+            </div>
+
+            <div class="rollforward-summary-grid" id="rollforward-summary-grid"></div>
+
+            <div class="rollforward-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Highest extension-like share</h4>
+                  <p>Extension plus extension-and-repricing as a share of historically near-term fair value</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Share</th>
+                        <th>Context</th>
+                      </tr>
+                    </thead>
+                    <tbody id="rollforward-extension-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Highest still-near-term share</h4>
+                  <p>Historically near-term positions that remained near-term one quarter later</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Share</th>
+                        <th>Context</th>
+                      </tr>
+                    </thead>
+                    <tbody id="rollforward-remains-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="profile-note" id="rollforward-coverage-note"></p>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="credit-health">
+          <section class="section reveal" id="documentation">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Credit Health</p>
+                <h3>Loose documentation and LMT vulnerability can turn apparent seniority into weaker recoveries</h3>
+                <p class="section-lead">This tab adds market-level covenant context and known restructuring case intersections so the viewer can separate protected seniority from fragile seniority.</p>
+              </div>
+            </div>
+
+            <div class="documentation-summary-grid" id="documentation-summary-grid"></div>
+
+            <div class="documentation-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Market documentation and distress markers</h4>
+                  <p>Curated research overlay with dated source references</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Signal</th>
+                        <th>Value</th>
+                        <th>Source</th>
+                      </tr>
+                    </thead>
+                    <tbody id="documentation-signal-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Current watchlist exposure leaders</h4>
+                  <p>Latest borrower intersections with known LMT / selective-default cases</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Share</th>
+                        <th>Context</th>
+                      </tr>
+                    </thead>
+                    <tbody id="documentation-exposure-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="profile-note" id="documentation-coverage-note"></p>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="screen">
+          <section class="section reveal" id="screen">
+            <div class="section-header">
+              <div>
+                <p class="eyebrow">Screen</p>
+                <h3>Turn the market map into a shortlist instead of another wall of information</h3>
+                <p class="section-lead">This is the action layer: separate names that deserve work now from cheap-looking names that still lack enough visible proof.</p>
+              </div>
+            </div>
+
+            <div class="screening-summary-grid" id="screening-summary-grid"></div>
+
+            <div class="screening-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Priority underwriting shortlist</h4>
+                  <p>Higher-scoring names with medium or high visible-data confidence</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Score</th>
+                        <th>Confidence</th>
+                        <th>Read</th>
+                      </tr>
+                    </thead>
+                    <tbody id="screening-shortlist-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Speculative watchlist</h4>
+                  <p>Cheap or interesting names held back mainly by thin current data coverage</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Score</th>
+                        <th>Confidence</th>
+                        <th>Read</th>
+                      </tr>
+                    </thead>
+                    <tbody id="screening-watchlist-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="screening-layout">
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Potentially mispriced now</h4>
+                  <p>Discounted versus NAV and peers without a dominant visible stress flag</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>P / NAV</th>
+                        <th>Peer Gap</th>
+                        <th>Read</th>
+                      </tr>
+                    </thead>
+                    <tbody id="screening-potential-table"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="table-card">
+                <div class="chart-header">
+                  <h4>Cheap, but burdened by stress</h4>
+                  <p>Names where discount alone is not enough</p>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>BDC</th>
+                        <th>Discount</th>
+                        <th>Bucket</th>
+                        <th>Read</th>
+                      </tr>
+                    </thead>
+                    <tbody id="screening-stress-table"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <div class="chart-header">
+                <h4>All live valuation rows</h4>
+                <p>Current public BDC ranking by peer-relative discount</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>BDC</th>
+                      <th>Bucket</th>
+                      <th>Discount</th>
+                      <th>P / NAV</th>
+                      <th>Yield</th>
+                    </tr>
+                  </thead>
+                  <tbody id="screening-ranked-table"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <p class="profile-note" id="screening-coverage-note"></p>
+          </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="market-map">
+        <section class="section reveal" id="exposure">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Market Map</p>
+              <h3>See where the market currently owns risk before drilling into quality</h3>
+              <p class="section-lead">Start here when you want to know whether a single-name problem is idiosyncratic or part of a broader crowded exposure bucket.</p>
+            </div>
+            <div class="view-switch" id="view-switch">
+              <button type="button" data-view="combined" class="is-active">Combined</button>
+              <button type="button" data-view="public_traded">Public</button>
+              <button type="button" data-view="non_traded_retail">Retail Non-Traded</button>
+            </div>
+          </div>
+
+          <div class="stats-grid reveal" id="stats-grid"></div>
+
+          <div class="exposure-layout">
+            <div class="chart-card">
+              <div class="chart-header">
+                <h4>Top sectors by fair value</h4>
+                <p id="chart-context"></p>
+              </div>
+              <div class="bars" id="sector-bars"></div>
+            </div>
+
+            <div class="table-card">
+              <div class="chart-header">
+                <h4>Sector table</h4>
+                <p>Fair value in USD billions</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sector</th>
+                      <th>FV</th>
+                      <th>Share</th>
+                      <th>BDCs</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sector-table"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Trend Layer</p>
+              <h3>Latest exposure matters less without a view of how concentration is changing</h3>
+              <p class="section-lead">This is the first historical panel for listed BDC concentration. Use it to tell whether crowding is stable, rising, or already easing.</p>
+            </div>
+          </div>
+
+          <div class="screening-summary-grid" id="market-trend-summary-grid"></div>
+
+          <div class="maturity-layout">
+            <div class="table-card">
+              <div class="chart-header">
+                <h4>Public market concentration over time</h4>
+                <p>Top sector, top 3 sectors, and sector HHI across filing batches</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Period</th>
+                      <th>Top Sector</th>
+                      <th>Top Sector Share</th>
+                      <th>Top 3 Share</th>
+                      <th>HHI</th>
+                    </tr>
+                  </thead>
+                  <tbody id="market-trend-table"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <div class="chart-header">
+                <h4>Largest latest sector-share changes</h4>
+                <p>Latest batch versus prior batch</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sector</th>
+                      <th>Latest Share</th>
+                      <th>Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody id="market-trend-change-table"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <p class="profile-note" id="market-trend-note"></p>
+
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Borrower Crowding</p>
+              <h3>One of the hardest public-data questions is who is crowded across the whole listed market</h3>
+              <p class="section-lead">Search visible borrowers across public BDCs and see which names are shared most heavily, rather than reading each lender one at a time.</p>
+            </div>
+          </div>
+
+          <div class="screening-summary-grid" id="crowding-summary-grid"></div>
+
+          <div class="table-card">
+            <div class="chart-header">
+              <div>
+                <h4>Search borrowers across public BDCs</h4>
+                <p id="borrower-search-count"></p>
+              </div>
+              <div class="search-controls">
+                <label class="search-wrap">
+                  <span class="sr-only">Search borrowers</span>
+                  <input id="borrower-search-input" type="search" placeholder="Search borrower, portfolio company, or issuer" />
+                </label>
+                <label class="select-wrap compact-select">
+                  <span class="sr-only">Filter holder count</span>
+                  <select id="borrower-holder-filter">
+                    <option value="2">2+ holders</option>
+                    <option value="3">3+ holders</option>
+                  </select>
+                </label>
+                <label class="select-wrap compact-select">
+                  <span class="sr-only">Sort crowded borrowers</span>
+                  <select id="borrower-sort-select">
+                    <option value="shared_fv">Sort by shared fair value</option>
+                    <option value="holders">Sort by holder count</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Borrower</th>
+                    <th>Industry</th>
+                    <th>BDCs</th>
+                    <th>Shared FV</th>
+                    <th>Holders</th>
+                  </tr>
+                </thead>
+                <tbody id="borrower-crowding-table"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <p class="profile-note" id="borrower-crowding-note"></p>
+        </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="explorer">
+        <section class="section reveal" id="explorer">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Single Name</p>
+              <h3>Translate market-level signals into a specific BDC underwriting review</h3>
+              <p class="section-lead">This tab is the workbench. Pick one BDC, generate a fast underwriting read, then challenge it using the detail panels below.</p>
+            </div>
+            <label class="select-wrap">
+              <span>Choose BDC</span>
+              <select id="bdc-select"></select>
+            </label>
+          </div>
+
+          <div class="workbench-grid">
+            <article class="workbench-card workbench-primary">
+              <p class="eyebrow">Current Read</p>
+              <h4 id="workbench-headline"></h4>
+              <p class="workbench-summary" id="workbench-summary"></p>
+              <div class="workbench-chip-row" id="workbench-chip-row"></div>
+            </article>
+
+            <article class="workbench-card">
+              <p class="eyebrow">Screen Bucket</p>
+              <h4 id="workbench-bucket"></h4>
+              <p class="workbench-summary" id="workbench-bucket-note"></p>
+              <div class="workbench-chip-row" id="workbench-bucket-chips"></div>
+            </article>
+          </div>
+
+          <div class="workbench-view-nav" id="workbench-view-nav" aria-label="Underwriting Perspectives">
+            <button type="button" class="is-active" data-workbench-tab="bull">Bull</button>
+            <button type="button" data-workbench-tab="bear">Bear</button>
+            <button type="button" data-workbench-tab="need-proof">Need Proof</button>
+          </div>
+
+          <div class="workbench-view-card">
+            <p class="eyebrow" id="workbench-view-label"></p>
+            <h4 id="workbench-view-title"></h4>
+            <p class="workbench-summary" id="workbench-view-summary"></p>
+            <ul class="workbench-list" id="workbench-view-list"></ul>
+          </div>
+
+          <div class="explorer-grid">
+            <div class="profile-card">
+              <div class="profile-head">
+                <div>
+                  <p class="eyebrow" id="profile-ticker"></p>
+                  <h4 id="profile-name"></h4>
+                </div>
+                <span class="profile-chip" id="profile-strategy"></span>
+              </div>
+              <div class="profile-metric">
+                <span>Visible borrower-level fair value</span>
+                <strong id="profile-visible-fv"></strong>
+              </div>
+              <div class="profile-mini-grid" id="profile-mini-grid"></div>
+              <p class="profile-note">
+                This section uses the borrower-level current-period extract. Some names still lack clean industry tags, so this is a review surface rather than a final audited position table.
+              </p>
+            </div>
+
+            <div class="table-card">
+              <div class="chart-header">
+                <h4>Top visible positions</h4>
+                <p>Fair value in USD millions</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Issuer</th>
+                      <th>Industry</th>
+                      <th>FV</th>
+                      <th>Cost</th>
+                    </tr>
+                  </thead>
+                  <tbody id="positions-table"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="single-name-grid">
+            <div class="chart-card">
+              <div class="chart-header">
+                <h4>Selected BDC sector concentration</h4>
+                <p>Top labeled sectors in the current static extract</p>
+              </div>
+              <div class="bars" id="bdc-sector-bars"></div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-header">
+                <h4>Single-name risk modules</h4>
+                <p>What is already live vs what needs the next data layer</p>
+              </div>
+              <div class="risk-pillar-grid" id="bdc-risk-grid"></div>
+            </div>
+          </div>
+
+          <div class="explorer-detail-nav" id="explorer-detail-nav" aria-label="Single Name Detail Tabs">
+            <button type="button" class="is-active" data-explorer-tab="trend">Trend</button>
+            <button type="button" data-explorer-tab="crowding">Crowding</button>
+            <button type="button" data-explorer-tab="maturity">Maturity Wall</button>
+            <button type="button" data-explorer-tab="rollforward">Roll-Forward</button>
+            <button type="button" data-explorer-tab="documentation">Docs / LMT</button>
+          </div>
+
+          <div class="table-card explorer-subtable explorer-detail-panel is-active" data-explorer-panel="trend">
+            <div class="chart-header">
+              <h4>Concentration and maturity trend</h4>
+              <p>How this BDC's visible concentration and refinancing pressure moved across filing batches</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Period</th>
+                    <th>Top Sector</th>
+                    <th>Top 3 Share</th>
+                    <th>HHI</th>
+                    <th>12m Wall</th>
+                  </tr>
+                </thead>
+                <tbody id="bdc-trend-table"></tbody>
+              </table>
+            </div>
+            <p class="profile-note" id="bdc-trend-note"></p>
+          </div>
+
+          <div class="table-card explorer-subtable explorer-detail-panel" data-explorer-panel="crowding">
+            <div class="chart-header">
+              <h4>Cross-BDC crowded borrowers</h4>
+              <p>Current visible issuers in this BDC that are also held by other public BDCs</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Issuer</th>
+                    <th>Industry</th>
+                    <th>Holders</th>
+                    <th>Own FV</th>
+                    <th>Other Holders</th>
+                  </tr>
+                </thead>
+                <tbody id="bdc-crowding-table"></tbody>
+              </table>
+            </div>
+            <p class="profile-note" id="bdc-crowding-note"></p>
+          </div>
+
+          <div class="table-card explorer-subtable explorer-detail-panel" data-explorer-panel="maturity">
+            <div class="chart-header">
+              <h4>Near-term maturities</h4>
+              <p>Top structured maturities within 24 months in the latest filing</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Instrument</th>
+                    <th>Maturity</th>
+                    <th>FV</th>
+                  </tr>
+                </thead>
+                <tbody id="bdc-maturity-table"></tbody>
+              </table>
+            </div>
+            <p class="profile-note" id="bdc-maturity-note"></p>
+          </div>
+
+          <div class="table-card explorer-subtable explorer-detail-panel" data-explorer-panel="rollforward">
+            <div class="chart-header">
+              <h4>Recent roll-forward events</h4>
+              <p>How near-term positions were handled across adjacent SEC batches</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Instrument</th>
+                    <th>Window</th>
+                    <th>Outcome</th>
+                    <th>Near-Term FV</th>
+                    <th>Delta</th>
+                    <th>Confidence</th>
+                  </tr>
+                </thead>
+                <tbody id="bdc-rollforward-table"></tbody>
+              </table>
+            </div>
+            <p class="profile-note" id="bdc-rollforward-note"></p>
+          </div>
+
+          <div class="table-card explorer-subtable explorer-detail-panel" data-explorer-panel="documentation">
+            <div class="chart-header">
+              <h4>Known LMT / distressed watchlist matches</h4>
+              <p>Current borrower intersections with known restructuring cases</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Issuer</th>
+                    <th>Case Type</th>
+                    <th>Event</th>
+                    <th>Recovery Hit</th>
+                    <th>Source</th>
+                  </tr>
+                </thead>
+                <tbody id="bdc-documentation-table"></tbody>
+              </table>
+            </div>
+            <p class="profile-note" id="bdc-documentation-note"></p>
+          </div>
+        </section>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="framework">
+        <section class="section reveal" id="method">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Framework</p>
+              <h3>What is live, what is inferred, and what still needs deeper data</h3>
+              <p class="section-lead">Use this tab last. It tells you where the current static build is already decision-useful and where it is still only directional.</p>
+            </div>
+          </div>
+
+          <div class="method-grid" id="method-grid"></div>
+        </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+bdc_name,ticker,strategy_tag,matched_issuer_count,matched_case_count,high_impact_case_count,matched_fair_value,visible_fair_value,matched_visible_share_pct,worst_recovery_change_pct,top_current_match
+NEW MOUNTAIN FINANCE CORP,NMFC,diversified_direct_lending,1,2,2,18076000.0000,2377331000.0000,0.7603,-55.0000,"TMK Hawk Parent, Corp."
+ARES CAPITAL CORP,ARCC,diversified_direct_lending,1,1,0,40100000.0000,24278300000.0000,0.1652,,"Pluralsight, Inc."
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,diversified_direct_lending,1,1,1,691000.0000,5502853000.0000,0.0126,-45.0000,Mitel Networks

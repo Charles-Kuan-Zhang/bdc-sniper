@@ -1,0 +1,13 @@
+{
+  "name": "bdc-sniper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static public BDC mispricing workbench served as a Railway-ready web app.",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

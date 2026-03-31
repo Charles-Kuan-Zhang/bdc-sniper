@@ -1,0 +1,6 @@
+batch_label,period,classification,labeled_fair_value,top_sector,top_sector_share_pct,top3_sector_share_pct,sector_hhi
+2025q1,2024-12-31,public_traded,109323484424.0000,software,19.4630,46.0003,1113.0000
+2025_05,2025-03-31,public_traded,93530788707.0000,software,18.0581,48.2084,1133.6000
+2025_08,2025-06-30,public_traded,102378717598.0000,software,17.4696,46.4696,1088.7000
+2025_11,2025-09-30,public_traded,107630958769.0000,software,16.8767,46.5142,1088.9000
+2026_02,2025-12-31,public_traded,141626452089.0000,software,18.6871,46.9104,1134.0000

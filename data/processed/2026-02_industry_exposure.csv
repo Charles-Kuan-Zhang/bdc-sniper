@@ -1,0 +1,877 @@
+bdc_name,ticker,classification,strategy_tag,industry_raw,cost,fair_value,source_mode,row_count
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Automobiles And Components Sector,392500000.0000,382700000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Capital Goods,1288400000.0000,1349900000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Commercial And Professional Services,2806900000.0000,2776700000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Consumer Durables And Apparel Sector,577200000.0000,583900000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Consumer Services,1641700000.0000,1663400000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Data Centers,40800000.0000,40100000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Energy Sector,345900000.0000,301700000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Financial Services Sector,3434900000.0000,3664300000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Food and Beverage Sector,343200000.0000,326300000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Gas Utilities,103000000.0000,106000000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Healthcare Sector,3472000000.0000,3333500000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Household And Personal Products,414200000.0000,416400000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Independent Power And Renewable Electricity Producers,581200000.0000,642700000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Insurance Sector,1457400000.0000,1521400000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Investment Funds And Vehicles,1120800000.0000,1142000000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Materials Sector,665500000.0000,656600000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,"Pharmaceuticals, Biotechnology And Life Sciences",800400000.0000,794900000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Retailing and Distribution,1449900000.0000,1424700000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Software And Services,7030900000.0000,7032300000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,"Sports, Media And Entertainment",1150300000.0000,1191600000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Technology Hardware And Equipment,58400000.0000,60600000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Telecommunication Services,61800000.0000,60600000.0000,blank_investment_type,1
+ARES CAPITAL CORP,ARCC,public_traded,diversified_direct_lending,Transportation,12600000.0000,12500000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Aerospace & Defense,211561000.0000,239973000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Aerospace Sector,237633000.0000,235307000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Automotive Sector,198116000.0000,193148000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Beverage Food and Tobacco.,27292000.0000,27338000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Capital Equipment,105482000.0000,56654000.0000,blank_investment_type,6
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Chemicals Sector,48895000.0000,47767000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Chemicals, Plastics and Rubber",48895000.0000,103933000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Construction Sector,136760000.0000,137827000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Consumer Goods Durable,53098000.0000,51259000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Consumer Goods Non Durable,70788000.0000,67550000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Consumer Goods Wholesale,8084000.0000,1103000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Consumer Sector Durable,53098000.0000,51259000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Consumer, Durable",46644000.0000,45098000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Consumer, Non Durable",98805000.0000,98040000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Consumer, Wholesale",5038000.0000,1277000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Containers Packaging And Glass,33970000.0000,34160000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Environmental Industries Sector,111906000.0000,115785000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Fire Finance,205904000.0000,223125000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Fire Finance Sector,101357000.0000,114894000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Fire Insurance,80492000.0000,81611000.0000,blank_investment_type,5
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Food and Beverage Sector,116454000.0000,115105000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Healthcare & Pharmaceuticals,491729000.0000,486986000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Healthcare Sector,213870000.0000,210063000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,High Tech Industries,521494000.0000,271004000.0000,blank_investment_type,6
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Hotel, Gaming And Leisure",92319000.0000,93167000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Investment Vehicles,426942000.0000,399051000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Media: Advertising, Printing & Publishing",29956000.0000,64186000.0000,blank_investment_type,6
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Media: Broadcasting & Subscription,29652000.0000,29799000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Media: Diversified & Production,87854000.0000,45408000.0000,blank_investment_type,4
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Metals Mining,11551000.0000,11524000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Metals and Mining,9184000.0000,9158000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Retail,26314000.0000,17613000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Retail Sector,63256000.0000,45754000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Services, Business",228836000.0000,253954000.0000,blank_investment_type,8
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,"Services, Consumer",64981000.0000,62729000.0000,blank_investment_type,5
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Telecommunications,69265000.0000,68458000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Transportation Cargo,172647000.0000,179670000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Transportation Consumer,25839000.0000,26118000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Transportation Consumer Sector,54629000.0000,55243000.0000,blank_investment_type,2
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Transportation Sector,96830000.0000,108504000.0000,blank_investment_type,1
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Utilities Electric,12475000.0000,12469000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Utilities Water,16356000.0000,16444000.0000,blank_investment_type,3
+"BAIN CAPITAL SPECIALTY FINANCE, INC.",BCSF,public_traded,diversified_direct_lending,Wholesale,87694000.0000,79564000.0000,blank_investment_type,3
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Aerospace Sector,,66828000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Automotive Sector,,12505000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,"Banking, Finance, Insurance And Real Estate",,130393000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,"Beverage, Food And Tobacco",,32102000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Capital Equipment,,40454000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Chemicals Sector,,26223000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Construction Sector,,28031000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Consumer Goods: Durable,,24400000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Consumer Goods: Non-Durable,,28825000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Container and Packaging Sector,,32380000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Energy: Electricity,,8968000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Energy: Oil And Gas,,11493000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Environmental Industries,,15460000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Forest Products & Paper,,2521000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Healthcare And Pharmaceuticals,,136378000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,High Tech Industries,,118164000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,"Hotel, Gaming And Leisure",,28795000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Investment Funds And Vehicles,,10274000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,"Media: Advertising, Printing And Publishing",,14565000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Media: Broadcasting And Subscription,,13702000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Media: Diversified And Production,,48553000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Metals And Mining,,5250000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Retail Sector,,9728000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Services: Business,,221756000.0000,blank_investment_type,2
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Services: Consumer,,71818000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Structured Products,39462000.0000,29628000.0000,typed_only,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Telecommunications,,20859000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Transportation: Cargo,,38392000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Transportation: Consumer,,8312000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Utilities: Electric,,17437000.0000,blank_investment_type,1
+"BARINGS BDC, INC.",BBDC,public_traded,diversified_direct_lending,Utilities: Oil And Gas,,1741000.0000,blank_investment_type,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Aerospace Sector,19877732.0000,19817558.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Automotive Sector,38213515.0000,38191573.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Building Products,12497626.0000,8524304.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Capital Markets,44423669.0000,44862284.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Commercial and Industrial Sector,17108892.0000,16893904.0000,typed_only,2
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Construction Sector,44870499.0000,39921126.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Consumer Finance,12433550.0000,12283145.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Consumer Sector,104074400.0000,75563481.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Container and Packaging Sector,21869384.0000,7291335.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Diversified Consumer Services Sector,58831527.0000,4035999.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Diversified Financial Services Sector,34394257.0000,51519654.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Electric Utilities,869734.0000,379846.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Electrical Equipment,30668180.0000,27792569.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Entertainment Sector,9429448.0000,9696081.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Financial Services Sector,115149582.0000,105071949.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Health Care Technology,72400509.0000,72504751.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Healthcare Sector,50286802.0000,50988237.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,I T Services,48104079.0000,45726920.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Insurance Sector,20163764.0000,20690414.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Internet Software and Services,209660352.0000,194751698.0000,typed_only,2
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Internet and Catalog Retail,2615550.0000,2611550.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Life Sciences Tools and Services,16860252.0000,17190641.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Machinery and Equipment,19360410.0000,18877571.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Media Content,33263072.0000,32413538.0000,typed_only,2
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Paper and Forest Products,44723327.0000,26737254.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Professional Services,122215849.0000,131492840.0000,typed_only,2
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Real Estate Sector,21248259.0000,21315562.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Retail Sector,33838253.0000,33442016.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Road and Rail,54602170.0000,54890000.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Semiconductors and Semiconductor Equipment,9128626.0000,5935363.0000,typed_only,1
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Software,225447853.0000,220207501.0000,typed_only,2
+BLACKROCK TCP CAPITAL CORP.,TCPC,public_traded,diversified_direct_lending,Textiles Apparel and Luxury Goods,51257536.0000,51576110.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Aerospace And Defense Sector,588466000.0000,584784000.0000,typed_only,3
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Air Freight & Logistics Sector,276899000.0000,263378000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Biotechnology Sector,155051000.0000,156043000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Building Products Sector,208660000.0000,190685000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Commercial Services & Supplies Sector,1131692000.0000,1136282000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Construction & Engineering Sector,172679000.0000,173754000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Consumer Sector,592467000.0000,590368000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Container and Packaging Sector,22064000.0000,22267000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Distributors Sector,307521000.0000,304043000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Diversified Telecommunication Services Sector,8419000.0000,10629000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Electric Utilities,197208000.0000,199162000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Electrical Equipment Sector,195760000.0000,196689000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,"Electronic Equipment, Instruments & Components",293478000.0000,297939000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Financial Services Sector,58458000.0000,59791000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Ground Transportation,19592000.0000,19770000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Health Care Equipment & Supplies Sector,54146000.0000,52203000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Health Care Providers & Services Sector,1422856000.0000,1332153000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Health Care Technology Sector,786565000.0000,785943000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,IT Services Sector,608144000.0000,596155000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Insurance Sector,1307888000.0000,1315110000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Interactive Media & Services Sector,11919000.0000,11491000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Life Sciences Tools & Services,117654000.0000,118119000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Machinery Sector,25279000.0000,28345000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Marine Sector,60512000.0000,64015000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Media Sector,81476000.0000,82177000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,"Oil, Gas & Consumable Fuels",66140000.0000,66609000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Paper & Forest Products,7448000.0000,7408000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Pharmaceuticals Sector,58600000.0000,59540000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Professional Services Sector,1362221000.0000,1367275000.0000,typed_only,3
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Real Estate Management & Development Sector,128137000.0000,133247000.0000,typed_only,2
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Software Sector,3001667000.0000,2913670000.0000,typed_only,3
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Trading Companies & Distributors Sector,138411000.0000,126243000.0000,typed_only,1
+BLACKSTONE SECURED LENDING FUND,BXSL,public_traded,diversified_direct_lending,Transportation Infrastructure Sector,398786000.0000,408829000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Advertising And Media,355096000.0000,396410000.0000,typed_only,3
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Aerospace Sector,232568000.0000,228640000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Asset Based Lending And Fund Finance,865799000.0000,1014113000.0000,typed_only,4
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Automotive Sector,510358000.0000,538586000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Buildings And Real Estate,750208000.0000,751875000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Business Services,444449000.0000,449030000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Chemicals Sector,546061000.0000,549906000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Consumer Sector,505327000.0000,385623000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Container and Packaging Sector,458182000.0000,459927000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Distribution Sector,229252000.0000,211206000.0000,typed_only,3
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Education,48859000.0000,44476000.0000,blank_investment_type,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Energy Equipment and Services,79184000.0000,79931000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Equity Investments Sector,62042000.0000,61927000.0000,blank_investment_type,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Financial Services Sector,619061000.0000,623609000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Food and Beverage Sector,823474000.0000,826331000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Healthcare Equipment And Services,712255000.0000,723276000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Healthcare Providers And Services,1583402000.0000,1489076000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Healthcare Technology Sector,1034077000.0000,1031076000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Household Products,360866000.0000,283125000.0000,typed_only,4
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Human Resource Support Services,345182000.0000,328386000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Infrastructure And Environmental Services,336201000.0000,372781000.0000,typed_only,4
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Insurance Sector,984274000.0000,1035716000.0000,typed_only,3
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Internet Software And Services,1815572000.0000,1849938000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Joint Ventures,422213000.0000,416105000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Leisure And Entertainment,326263000.0000,329720000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Manufacturing,796996000.0000,866225000.0000,typed_only,2
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Pharmaceuticals,202494000.0000,218504000.0000,typed_only,3
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Professional Services,469418000.0000,473690000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Retail Sector,12950000.0000,1398000.0000,blank_investment_type,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Telecommunication,22269000.0000,9820000.0000,typed_only,1
+BLUE OWL CAPITAL CORP,OBDC,public_traded,diversified_direct_lending,Transportation,75791000.0000,75794000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Aerospace Sector,230493000.0000,380768000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Airlines,48379000.0000,48112000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Application Software,1954086000.0000,1944367000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Asset Based Lending And Fund Finance,57713000.0000,57713000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Banks,42153000.0000,42553000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Beverages,1891000.0000,1904000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Building Products,74584000.0000,74848000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Buildings & Real Estate,182912000.0000,183120000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Capital Markets,116587000.0000,116723000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Commercial Services & Supplies,24778000.0000,24775000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Construction Sector,37774000.0000,35169000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Consumer Finance,65358000.0000,65334000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Diversified Consumer Services,472879000.0000,478311000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Diversified Financial Services,1288178000.0000,1403129000.0000,typed_only,5
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Diversified Support Services,34508000.0000,34488000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Electrical Equipment,196059000.0000,197055000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Equity Real Estate Investment Trusts (REITs),118456000.0000,119004000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Food & Staples Retailing,187024000.0000,187088000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Health Care Equipment & Supplies,280087000.0000,282240000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Health Care Providers & Services,494256000.0000,487355000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Healthcare Technology,1989870000.0000,1984030000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,"Hotels, Restaurants & Leisure",105477000.0000,109950000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Household Durables,83166000.0000,83345000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Industrial Conglomerates,104233000.0000,104308000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Insurance Sector,617876000.0000,633092000.0000,typed_only,4
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Internet & Direct Marketing Retail,161474000.0000,156245000.0000,typed_only,4
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Joint Ventures,53483000.0000,53355000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Life Sciences Tools & Services,294439000.0000,297118000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Media,128347000.0000,128668000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Multiline Retail,28396000.0000,28326000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Pharmaceuticals,130466000.0000,140124000.0000,typed_only,3
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Professional Services,877474000.0000,873467000.0000,typed_only,2
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Real Estate Management & Development,34594000.0000,34814000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Road & Rail,11318000.0000,12476000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Specialty Retail,114936000.0000,114743000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Systems Software,2560108000.0000,2534023000.0000,typed_only,3
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Technology Sector,667159000.0000,603248000.0000,typed_only,4
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Thrifts & Mortgage Finance,1625000.0000,2000.0000,typed_only,1
+BLUE OWL TECHNOLOGY FINANCE CORP.,OTF,public_traded,technology_lending,Wireless Telecommunication Services,74221000.0000,74926000.0000,typed_only,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Building & Infrastructure Products Sector,9706000.0000,7244000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Business Services Sector,99284000.0000,94580000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Commercial Services & Supplies,54502000.0000,55533000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Commercial Services and Supplies,54502000.0000,55533000.0000,typed_only,2
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Consumer Products Sector,189105000.0000,191988000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Consumer Services Sector,190087000.0000,180100000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Distribution Sector,10753000.0000,13632000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Education Sector,42227000.0000,30244000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Energy Services (Midstream) Sector,22189000.0000,22505000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Environmental Services Sector,60399000.0000,55907000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Financial Services Sector,71620000.0000,81841000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,"Food, Agriculture And Beverage Sector",131443000.0000,120559000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Healthcare Equipment & Supplies Sector,64894000.0000,71118000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Healthcare Products Sector,37131000.0000,36709000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Healthcare Services Sector,283630000.0000,254782000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Industrial Machinery Sector,74519000.0000,69855000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Industrial Products Sector,43947000.0000,55042000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Industrial Services Sector,46924000.0000,48178000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Media And Marketing Sector,188001000.0000,188986000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Movies & Entertainment Sector,25288000.0000,21998000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,"Pharmaceuticals, Biotechnology & Life Sciences Sector",53584000.0000,50836000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Research & Consulting Services Sector,62281000.0000,62841000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Restaurants Sector,35052000.0000,35318000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Software And IT Services Sector,53347000.0000,52962000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Specialty Retail Sector,37496000.0000,39744000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Technology Products & Components,4097000.0000,1200000.0000,typed_only,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Technology Sector,12899000.0000,8666000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Telecommunications Sector,44378000.0000,39403000.0000,blank_investment_type,1
+CAPITAL SOUTHWEST CORP,CSWC,public_traded,diversified_direct_lending,Transportation Sector,86480000.0000,122634000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Aerospace Sector,42071000.0000,41424000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Automotive Sector,56891000.0000,54627000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Business Services,184925000.0000,187064000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Capital Equipment,106173000.0000,105607000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Chemicals, Plastics And Rubber",32918000.0000,32582000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Construction Sector,111692000.0000,107881000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Consumer Goods, Durable",430000.0000,397000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Consumer Goods, Non-Durable",4501000.0000,4542000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Consumer Services,202265000.0000,198367000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Container and Packaging Sector,55138000.0000,55518000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Diversified Financial Services,190675000.0000,192592000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Energy Sector, Electricity",11838000.0000,12049000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Energy Sector, Oil And Gas",1101000.0000,1235000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Environmental Industries,57978000.0000,55954000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Food and Beverage Sector,16722000.0000,12342000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Healthcare Sector,457916000.0000,477306000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Investment Funds,171001000.0000,163614000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Leisure Products & Services Sector,120391000.0000,121680000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Media, Advertising, Printing And Publishing",318000.0000,241000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Media, Diversified And Production",12388000.0000,13500000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Retail Sector,20182000.0000,20299000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Software Sector,293250000.0000,296004000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Sovereign And Public Finance,6199000.0000,6146000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Technology Sector,160137000.0000,159078000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Telecommunications Sector,59286000.0000,59456000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Transportation Sector,26572000.0000,17325000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Transportation, Consumer",22924000.0000,22923000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Utilities, Oil And Gas Sector",14836000.0000,14828000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,"Utilities, Water, Sector",8498000.0000,8886000.0000,blank_investment_type,1
+"CARLYLE SECURED LENDING, INC.",CGBD,public_traded,diversified_direct_lending,Wholesale Sector,20194000.0000,20469000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Automobiles And Components,,33775000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Capital Goods,,28989000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Commercial And Professional Services,,241265000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Consumer Durables And Apparel,,12004000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Consumer Services,,138499000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Diversified Financials,,93081000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Energy,,3438000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Food And Staples Retailing,,1355000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Food Beverage And Tobacco,,14754000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Health Care Equipment And Services,,427641000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Household And Personal Products,,7268000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Insurance,,89672000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Materials,,5812000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Pharmaceuticals Biotechnology And Life Sciences,,72836000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Retailing,,64344000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Software & Services,319001000.0000,319087000.0000,typed_only,4
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Software And Services,,319087000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Technology Hardware And Equipment,,11352000.0000,blank_investment_type,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,"Technology, Hardware & Equipment",16196000.0000,11352000.0000,typed_only,1
+"CRESCENT CAPITAL BDC, INC.",CCAP,public_traded,diversified_direct_lending,Transportation,,4246000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Aerospace and Defense Manufacturing,35538000.0000,31197000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Building Products Manufacturing,45866000.0000,48553000.0000,blank_investment_type,3
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Business Services,24841000.0000,25900000.0000,blank_investment_type,12
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Component Manufacturing,18948000.0000,21672000.0000,blank_investment_type,9
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Consumer Products Sector [member],11230000.0000,11535000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Consumer Services,51321000.0000,48991000.0000,blank_investment_type,3
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Environmental Industries,29768000.0000,33944000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Healthcare Products,48979000.0000,46429000.0000,blank_investment_type,3
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Healthcare Services,68418000.0000,66379000.0000,blank_investment_type,6
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Industrial Cleaning And Coatings,18122000.0000,15826000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Information Technology Services,34995000.0000,35063000.0000,blank_investment_type,17
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Promotional Products,25203000.0000,26842000.0000,blank_investment_type,1
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Retail Sectors,38693000.0000,39934000.0000,blank_investment_type,2
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Specialty Distribution,72335000.0000,73042000.0000,blank_investment_type,5
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Transportation Services,8930000.0000,9573000.0000,blank_investment_type,2
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Utilities Services,68925000.0000,70396000.0000,blank_investment_type,5
+FIDUS INVESTMENT CORP,FDUS,public_traded,lower_middle_market,Utility Equipment Manufacturing,7125000.0000,7124000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Capital Goods Sector,,1542000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Commercial And Professional Services Sector,,1726000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Consumer Discretionary Distribution & Retail,,60000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Consumer Durables & Apparel Sector,,306000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Consumer Services Sector,,263000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Consumer Staples Distribution & Retail Sector,,99000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,"Credit Opportunities Partners JV, LLC",,1968000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Energy Sector,,24000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Equity Real Estate Investment Trusts (REITs) Sector,,264000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Financial Services Sector,,836000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,"Food, Beverage & Tobacco Sector",,56000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Health Care Equipment & Services Sector,,1668000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Household & Personal Products Sector,,112000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Insurance Sector,,547000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Materials Sector,,276000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Media & Entertainment Sector,,508000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,"Pharmaceuticals, Biotechnology & Life Sciences Sector",,217000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Real Estate Sector,,1000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Software & Services Sector,,2134000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Technology Hardware & Equipment Sector,,2000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Telecommunication Services Sector,,109000000.0000,blank_investment_type,1
+FS KKR CAPITAL CORP,FSK,public_traded,diversified_direct_lending,Transportation Sector,,291000000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Automobile,,9264000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,"Beverage, Food, and Tobacco",,77921000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Buildings and Real Estate,2355000.0000,2355000.0000,typed_only,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Cargo Transportation,,50000000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Diversified/Conglomerate Manufacturing,,203153000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Diversified/Conglomerate Services,,146845000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,"Healthcare, Education, and Childcare",,288403000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,"Home and Office Furnishings, Housewares and Durable Consumer Products",,29928000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Machinery,,26467000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Oil and Gas Industry,,16746000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Other Sectors,,12493000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Personal and Non-Durable Consumer Products,,13576000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Personal and Non-Durable Consumer Products (Manufacturing Only),14925000.0000,9215000.0000,typed_only,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,"Personal, Food, and Miscellaneous Services",,22751000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Printing and Publishing,,5365000.0000,blank_investment_type,1
+GLADSTONE CAPITAL CORP,GLAD,public_traded,lower_middle_market,Telecommunications,7770000.0000,3532000.0000,typed_only,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Aerospace And Defense,,177420000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Buildings And Real Estate,,71450000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Cargo Transport,,9933000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Chemicals, Plastics, And Rubber",,51665000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Diversified/Conglomerate Manufacturing,6150000.0000,5940000.0000,typed_only,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Diversified/Conglomerate Services,,194985000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Electronics,,67587000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Healthcare, Education, And Childcare",,44920000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Home And Office Furnishings, Housewares, And Durable Consumer Products",,166499000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Leisure, Amusement, Motion Pictures, And Entertainment",,104103000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Machinery (Non-Agriculture, Non-Construction, And Non-Electronic)",,144712000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,"Mining, Steel, Iron And Non-Precious Metals Total",,36882000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Oil And Gas 1,,124804000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Other Sectors,,11718000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Printing and Publishing,,7873000.0000,blank_investment_type,1
+GLADSTONE INVESTMENT CORPORATIONDE,GAIN,public_traded,lower_middle_market,Telecommunications,,8241000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Aerospace And Defense Sector,56260000.0000,56761000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Air Freight And Logistics Sector,52855000.0000,54748000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Auto Components Sector,34561000.0000,32882000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Automobiles Sector,419592000.0000,417454000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Banks Sector,12963000.0000,13017000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Beverages Sector,79917000.0000,70930000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Biotechnology Sector,2000000.0000,32000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Building Products Sector,63334000.0000,63232000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Capital Markets Sector,14109000.0000,14169000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Chemicals Sector,142565000.0000,136825000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Commercial Services & Supplies Sector,175813000.0000,177202000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Commercial Services and Supplies Sector,175813000.0000,177202000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Communications Equipment Sector,16532000.0000,16587000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Construction & Engineering Sector,12913000.0000,12989000.0000,typed_only,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Construction And Engineering Sector,12913000.0000,12989000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Container and Packaging Sector,124584000.0000,124489000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Containers & Packaging Sector,659000.0000,782000.0000,typed_only,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Diversified Consumer Services Sector,473574000.0000,462983000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Diversified Financial Services Sector,174558000.0000,178991000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Diversified Telecommunication Services Sector,1525000.0000,1529000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Electric Utilities Sector,7170000.0000,7524000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Electrical Equipment Sector,21062000.0000,21417000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Electronic Equipment, Instruments & Components Sector",33455000.0000,34112000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Electronic Equipment, Instruments And Components Sector",33455000.0000,34112000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Energy Equipment And Services Sector,4302000.0000,2067000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Food And Staples Retailing Sector,33057000.0000,33233000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Food Products Sector,224550000.0000,230912000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Healthcare Equipment And Supplies Sector,330185000.0000,335949000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Healthcare Providers And Services Sector,644215000.0000,636116000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Healthcare Technology Sector,365685000.0000,364564000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Heathcare Equipment And Supplies,3810000.0000,2067000.0000,typed_only,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Hotels, Restaurants & Leisure Sector",279846000.0000,280710000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Hotels, Restaurants And Leisure Sector",279846000.0000,280710000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Household Durables Sector,551000.0000,551000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Household Products Sector,9551000.0000,9602000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,IT Services Sector,283308000.0000,295214000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Industrial Conglomerates Sector,92198000.0000,98210000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Insurance Sector,435643000.0000,437475000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Insurance Sectors,435643000.0000,437475000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Internet And Direct Marketing Retail Sector,103940000.0000,89733000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Internet and Direst Marketing Retail Sector,103940000.0000,89733000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Leisure Products Sector,14487000.0000,15837000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Life Sciences Tools & Services Sector,120639000.0000,124060000.0000,typed_only,3
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Life Sciences Tools And Services Sector,125619000.0000,127646000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Machinery Sector,31300000.0000,31163000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Marine Sector,34299000.0000,33829000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Media Sector,18080000.0000,17585000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Multiline Retail Sector,32740000.0000,31251000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Oil, Gas & Consumable Fuels Sector",2170000.0000,1029000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Paper And Forest Products Sector,17839000.0000,18110000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Personal Products Sector,24333000.0000,24776000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Pharmaceuticals Sector,322837000.0000,322659000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Professional Services Sector,221025000.0000,224778000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Real Estate Management & Development Sector,112673000.0000,112486000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Real Estate Sector,112673000.0000,112486000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Road & Rail Sector,41704000.0000,41119000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Road And Rail Sector,41704000.0000,41119000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Software Sector,2288320000.0000,2303248000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Specialty Retail Sector,455905000.0000,443848000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Textiles, Apparel & Luxury Goods Sector",43815000.0000,42094000.0000,typed_only,2
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,"Textiles, Apparel And Luxury Goods Sector",43815000.0000,42094000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Trading Companies And Distributors Sector,57092000.0000,52358000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Transportation Infrastructure Sector,8999000.0000,9058000.0000,blank_investment_type,1
+"GOLUB CAPITAL BDC, INC.",GBDC,public_traded,diversified_direct_lending,Water Utilities Sector,74118000.0000,74148000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Aerospace And Defense,221896000.0000,222168000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Air Freight & Logistics,105544000.0000,107388000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Airlines,22761000.0000,22885000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Auto Components,120837000.0000,119433000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Automobiles Sector,279926000.0000,282968000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Banks Sector,16552000.0000,16703000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Beverages,81309000.0000,80195000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Beverages Sector,81309000.0000,80195000.0000,typed_only,2
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Building Products,10748000.0000,10894000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Capital Markets,67137000.0000,67558000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Chemicals,147504000.0000,147512000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Commercial Services and Supplies,269615000.0000,270688000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Construction Materials,17011000.0000,16908000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Construction and Engineering,69311000.0000,69571000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Consumer Finance,26032000.0000,26110000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Container and Packaging Sector,139875000.0000,140946000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Diversified Consumer Services,491238000.0000,485857000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Diversified Financial Services,551789000.0000,559093000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Electric Utilities,11494000.0000,11618000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Electrical Equipment Sector,21411000.0000,21708000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Food Products,136679000.0000,138501000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Food and Staples Retailing,24080000.0000,24207000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Healthcare Equipment And Supplies,549998000.0000,555593000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Healthcare Providers And Services,531176000.0000,535037000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Healthcare Technology,665736000.0000,670164000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,"Hotels, Restaurants & Leisure",9380000.0000,11422000.0000,typed_only,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,"Hotels, Restaurants And Leisure",692964000.0000,699735000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Household Durables,18211000.0000,18265000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Household Products,21544000.0000,21660000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,IT Services,258959000.0000,260817000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Industrial Conglomerates,93488000.0000,92639000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Insurance Sector,537031000.0000,543200000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Leisure Products,47942000.0000,45643000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Life Sciences Tools And Services,140857000.0000,141291000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Machinery,65243000.0000,65505000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Media,63163000.0000,62881000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,"Oil, Gas and Consumable Fuels",6429000.0000,6424000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Paper and Forest Products,5951000.0000,5970000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Personal Products,19071000.0000,18810000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Pharmaceuticals,115051000.0000,117402000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Professional Services,409016000.0000,410244000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Real Estate Management and Development,4888000.0000,4900000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Road and Rail,40463000.0000,40363000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Software,1972464000.0000,2003879000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Specialized Finance,249992000.0000,251122000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Specialty Retail,362170000.0000,364884000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Trading Companies and Distributors,16676000.0000,15379000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Transportation Infrastructure,71677000.0000,72170000.0000,blank_investment_type,1
+GOLUB CAPITAL PRIVATE CREDIT FUND,,non_traded_retail,diversified_direct_lending,Water Utilities,46345000.0000,46520000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Application Software,,1087954000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Biotechnology Tools,,23164000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Communications & Networking,,26263000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Communications And Networking,28778000.0000,26263000.0000,typed_only,2
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Consumer & Business Products,,8810000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Consumer & Business Services,,449631000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Consumer And Business Products,9392000.0000,8810000.0000,typed_only,3
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Consumer And Business Services,36576000.0000,10591000.0000,blank_investment_type,3
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Defense Technologies,,140458000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Diversified Financial Services,115202000.0000,105896000.0000,blank_investment_type,5
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Drug Delivery,,14000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Drug Discovery & Development,,1039712000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Electronics & Computer Hardware,,66992000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Healthcare Services Other,,838508000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Information Services,,25889000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Manufacturing Technology,,20190000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Media Content Info,,32000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Medical Devices & Equipment,,77257000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Medical Devices And Equipment,250000.0000,218000.0000,blank_investment_type,2
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Semiconductors,,158000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Space Technologies,,47816000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Sustainable And Renewable Technology,,35759000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,System Software,,472144000.0000,blank_investment_type,1
+"HERCULES CAPITAL, INC.",HTGC,public_traded,venture_growth_lending,Total Industry Sectors,,4466647000.0000,blank_investment_type,1
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Aerospace And Defense,17439000.0000,17433000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Air Freight & Logistics,26015000.0000,26344000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Automobile Components,60832000.0000,18195000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Beverages,5578000.0000,5566000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Biotechnology,27301000.0000,27795000.0000,blank_investment_type,5
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Building Products,47810000.0000,47737000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Chemicals,98998000.0000,60324000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Commercial Services & Supplies,148754000.0000,148626000.0000,blank_investment_type,1
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Commercial Services and Supplies,148754000.0000,148626000.0000,blank_investment_type,16
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Communications Equipment,10782000.0000,10217000.0000,blank_investment_type,5
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Construction & Engineering,159501000.0000,142041000.0000,blank_investment_type,8
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Consumer Finance,73226000.0000,44466000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Consumer Staples Distribution & Retail,38408000.0000,37810000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Containers & Packaging,57780000.0000,58036000.0000,blank_investment_type,6
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Diversified Consumer Services,204427000.0000,204148000.0000,blank_investment_type,17
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Diversified Telecommunication Services,1553000.0000,1302000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Electrical Equipment,39719000.0000,33151000.0000,blank_investment_type,5
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,"Electronic Equipment, Instruments And Components",112550000.0000,108907000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,"Electronic Equipment, Instruments Components",217544000.0000,209349000.0000,blank_investment_type,6
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Energy Equipment & Services,3502000.0000,3527000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Entertainment,27144000.0000,27098000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Financial Services,111683000.0000,88723000.0000,blank_investment_type,8
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Food Products,71583000.0000,71510000.0000,blank_investment_type,8
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Ground Transportation,76813000.0000,71869000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Health Care Equipment & Supplies,224528000.0000,223720000.0000,blank_investment_type,9
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Health Care Providers & Services,305166000.0000,286835000.0000,blank_investment_type,20
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Health Care Technology,108145000.0000,108838000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,"Hotels, Restaurants & Leisure",114562000.0000,101770000.0000,blank_investment_type,11
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Household Durables,30717000.0000,26487000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,IT Services,81570000.0000,77336000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Insurance,69793000.0000,69934000.0000,blank_investment_type,6
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Interactive Media & Services,9895000.0000,2324000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Leisure Products,9983000.0000,8695000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Life Sciences Tools And Services,19388000.0000,18832000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Machinery,117000000.0000,117184000.0000,blank_investment_type,6
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Media,203014000.0000,210365000.0000,blank_investment_type,9
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Multi-Utilities,24238000.0000,21351000.0000,blank_investment_type,3
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Paper And Forest Products,14683000.0000,14588000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Passenger Airlines,93465000.0000,102798000.0000,blank_investment_type,2
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Personal Care Products,135774000.0000,133909000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Pharmaceuticals,83310000.0000,82689000.0000,blank_investment_type,9
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Professional Services,142661000.0000,142353000.0000,blank_investment_type,10
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Software,678483000.0000,664278000.0000,blank_investment_type,23
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Specialty Retail,26308000.0000,26598000.0000,blank_investment_type,3
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,"Technology Hardware, Storage & Peripherals",14170000.0000,14066000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,"Textiles, Apparel & Luxury Goods",29126000.0000,28210000.0000,blank_investment_type,4
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Trading Companies & Distributors,86637000.0000,81488000.0000,blank_investment_type,1
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Trading Companies And Distributors,169768000.0000,159463000.0000,blank_investment_type,7
+MIDCAP FINANCIAL INVESTMENT CORP,MFIC,public_traded,diversified_direct_lending,Transportation Infrastructure,18874000.0000,19128000.0000,blank_investment_type,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Aerospace Sector,57244000.0000,57588000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Air Freight And Logistics Sector,16781000.0000,16757000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Auto Components Sector,128291000.0000,120636000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Automobiles Sector,143903000.0000,144779000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Banking,2243000.0000,2243000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Beverages Sector,5308000.0000,5310000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Building Products,14958000.0000,14964000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Chemicals Sector,20712000.0000,19049000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Commercial Services And Supplies Sector,300290000.0000,291735000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Construction And Engineering Sector,89580000.0000,86536000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Consumer Sector,185134000.0000,184999000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Consumer Staples Distribution And Retail,28780000.0000,28565000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Container and Packaging Sector,47778000.0000,42376000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Distributors Sector,79276000.0000,67123000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Electrical Equipment Sector,13108000.0000,12945000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,"Electronic Equipment, Instruments And Components Sector",90813000.0000,88091000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Financial Services Sector,117851000.0000,118482000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Food and Beverage Sector,61435000.0000,46896000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Ground Transportation,34405000.0000,34841000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Health Care Equipment And Supplies Sector,12852000.0000,13037000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Health Care Providers Services Sector,201398000.0000,195689000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Health Care Technology,61580000.0000,62127000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Industrial Conglomerates Sector,58191000.0000,58951000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Insurance Sector,399914000.0000,402874000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Interactive Media And Services Sector,87593000.0000,76927000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Life Sciences Tools And Services,11689000.0000,11815000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Machinery Sector,40469000.0000,39270000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Pharmaceuticals Sector,27682000.0000,27812000.0000,blank_investment_type,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Professional Services Sector,205685000.0000,207314000.0000,blank_investment_type,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Real Estate Sector,138128000.0000,137543000.0000,blank_investment_type,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Software Sector,761904000.0000,760482000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Technology Sector,335328000.0000,337079000.0000,typed_only,2
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Transportation Infrastructure Sector,12990000.0000,12990000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Utilities Sector,24701000.0000,24979000.0000,typed_only,1
+MORGAN STANLEY DIRECT LENDING FUND,MSDL,public_traded,upper_middle_market,Wireless Telecommunication Services Sector,10211000.0000,10324000.0000,typed_only,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Business Products Sector,15897000.0000,16026000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Business Services Sector,573549000.0000,516701000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Chemicals Sector,9630000.0000,9671000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Consumer Products Sector,14283000.0000,14283000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Consumer Services Sector,193415000.0000,192842000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Container and Packaging Sector,76052000.0000,75324000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Education Sector,195960000.0000,118507000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Energy Sector,75771000.0000,65833000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Financial Services And Technology Sector,165745000.0000,172215000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Food and Beverage Sector,21193000.0000,21177000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Healthcare Sector,517598000.0000,463591000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,"Investment Funds, Including Investments In Joint Ventures",275632000.0000,275677000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Real Estate Sector,81370000.0000,115127000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Software Sector,533638000.0000,526440000.0000,blank_investment_type,1
+NEW MOUNTAIN FINANCE CORP,NMFC,public_traded,diversified_direct_lending,Transportation Sector,162382000.0000,158599000.0000,blank_investment_type,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Aerospace and Defense,32925000.0000,33518000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Automotive Sector,72686000.0000,64324000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Banking, Finance, Insurance & Real Estate",78876000.0000,78612000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Beverage, Food & Tobacco",150889000.0000,149620000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Capital Equipment,108565000.0000,112860000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Chemicals, Plastics & Rubber",24409000.0000,21562000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Construction & Building,135216000.0000,135430000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Consumer Goods Durable,23834000.0000,24526000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Consumer Goods Non-Durable,31128000.0000,31512000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Consumer Sector,87181000.0000,85056000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Containers, Packaging and Glass",80247000.0000,78969000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Energy, Electricity",30295000.0000,30556000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Environmental Industries,88804000.0000,88721000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Healthcare and Pharmaceuticals,365699000.0000,357150000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,High Tech Industries,80564000.0000,78997000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Hotel, Game & Leisure",3169000.0000,3241000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Media, Advertising, Printing & Publishing",18899000.0000,18239000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Media, Diversified & Production",21899000.0000,16329000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Services, Business",345691000.0000,338416000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Sovereign and Public Finance,12569000.0000,13615000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Telecommunications,69596000.0000,69613000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Transportation, Cargo",66059000.0000,59889000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Transportation, Consumer",10400000.0000,10415000.0000,typed_only,1
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Utilities, Electric",28020000.0000,27611000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,"Utilities, Water",10207000.0000,10502000.0000,typed_only,2
+NUVEEN CHURCHILL DIRECT LENDING CORP.,NCDL,public_traded,upper_middle_market,Wholesale,23380000.0000,23166000.0000,typed_only,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Advertising Industry,11460000.0000,11556000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Aerospace & Defense,156924000.0000,158962000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Air Freight & Logistics,16329000.0000,16361000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Airport Services,35494000.0000,20396000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Alternative Carriers,28062000.0000,27129000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Apparel Retail,18113000.0000,14473000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Application Software,548237000.0000,514364000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Automotive Retail,38079000.0000,37327000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Biotechnology,34992000.0000,35314000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Broadcasting,4612000.0000,4353000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Broadline Retail,23724000.0000,23641000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Building Products,34398000.0000,34303000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Cable & Satellite,29636000.0000,30224000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Casinos & Gaming,19266000.0000,19308000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Communications Equipment,42529000.0000,42438000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Construction & Engineering,48915000.0000,45214000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Construction Machinery & Heavy Transportation Equipment,33744000.0000,33892000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Data Processing & Outsourced Services,34984000.0000,26134000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Distributors,1733000.0000,2564000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Diversified Chemicals,20043000.0000,22786000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Diversified Financial Services,60644000.0000,62932000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Diversified Real Estate Activities,1500000.0000,1503000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Diversified Support Services,59947000.0000,59453000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Drug Retail,29552000.0000,29588000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Education Services,23121000.0000,21328000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Electrical Components & Equipment,32646000.0000,32613000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Environmental & Facilities Services,56223000.0000,53158000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Health Care Distributors,26964000.0000,26251000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Health Care Equipment,90523000.0000,65041000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Health Care Services,179550000.0000,141054000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Health Care Supplies,31566000.0000,31528000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Health Care Technology,110119000.0000,132449000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Home Furnishings,2463000.0000,2463000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Home Improvement Retail,18738000.0000,767000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,"Hotels, Resorts & Cruise Lines",21356000.0000,20861000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Housewares & Specialties,2673000.0000,2358000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Industrial Machinery & Supplies & Components,22642000.0000,23482000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Insurance Brokers,27200000.0000,27339000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Interactive Media & Services,134184000.0000,135425000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Internet Services & Infrastructure,40776000.0000,40973000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Life Sciences Tools And Services,68017000.0000,68222000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,"Metal, Glass & Plastic Containers",70284000.0000,10810000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Movies & Entertainment,10657000.0000,10714000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Multi-Sector Holdings,249916000.0000,193644000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Office Services & Supplies,16285000.0000,16172000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Oil & Gas Drilling,7746000.0000,7612000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Oil & Gas Storage & Transportation,17427000.0000,10981000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Other Specialty Retail,3412000.0000,3433000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Packaged Foods & Meats,32836000.0000,32768000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Paper & Plastic Packaging Products & Materials,38657000.0000,34137000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Personal Care Products,50627000.0000,47611000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Pharmaceuticals,100446000.0000,99964000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Property & Casualty Insurance,24526000.0000,24574000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Real Estate Development,15233000.0000,15245000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Real Estate Operating Companies,46502000.0000,41505000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Real Estate Services,19258000.0000,19307000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Research & Consulting Services,23066000.0000,22599000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Soft Drinks & Non-alcoholic Beverages,56832000.0000,56359000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Specialized Consumer Services,83635000.0000,83527000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Specialized Finance,68228000.0000,68057000.0000,blank_investment_type,2
+OAKTREE SPECIALTY LENDING CORP,OCSL,public_traded,diversified_direct_lending,Systems Software,51718000.0000,50546000.0000,blank_investment_type,2
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Aerospace & Defense,536187000.0000,542263000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Air Freight & Logistics,53518000.0000,53677000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Alternative Carriers,67486000.0000,65004000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Application Software,1138786000.0000,1130307000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Asset Management & Custody Banks,50765000.0000,54251000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Biotechnology,10850000.0000,10600000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Broadcasting,19154000.0000,18080000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Building Products,195075000.0000,194844000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Cable & Satellite,74740000.0000,76126000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Casinos & Gaming,54682000.0000,54800000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Communications Equipment,80015000.0000,79845000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Construction & Engineering,183928000.0000,164474000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Construction Machinery & Heavy Transportation Equipment,86354000.0000,86687000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Consumer Finance,19749000.0000,19888000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Distributors,52527000.0000,53154000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Diversified Chemicals,44476000.0000,50562000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Diversified Financial Services,202991000.0000,209482000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Diversified Support Services,311456000.0000,309127000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Drug Retail,83869000.0000,83970000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Education Services,170176000.0000,165706000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Electrical Components & Equipment,96302000.0000,96744000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Environmental & Facilities Services,85024000.0000,81793000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Food Distributors,35415000.0000,37556000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Footwear,31650000.0000,34962000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Health Care Distributors,10328000.0000,10053000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Health Care Equipment,223662000.0000,227116000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Health Care Services,419658000.0000,419360000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Health Care Supplies,157204000.0000,157240000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Health Care Technology,217218000.0000,226066000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,"Hotels, Resorts & Cruise Lines",21399000.0000,20936000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Industrial Machinery & Supplies & Components,55984000.0000,55823000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Insurance Brokers,134868000.0000,135216000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Interactive Media & Services,263698000.0000,267708000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Life Sciences Tools & Services,318106000.0000,320048000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Movies & Entertainment,45241000.0000,45501000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Multi-Sector Holdings,28718000.0000,28766000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Office Services & Supplies,48398000.0000,48821000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Oil & Gas Drilling,22270000.0000,21894000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Other Specialty Retail,69095000.0000,71803000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Packaged Foods & Meats,222023000.0000,222093000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Paper & Plastic Packaging Products & Materials,146283000.0000,138080000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Personal Care Products,36482000.0000,36486000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Pharmaceuticals,274461000.0000,280075000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Property & Casualty Insurance,96348000.0000,97565000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Real Estate Development,9593000.0000,9600000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Real Estate Services,58382000.0000,58534000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Research & Consulting Services,76406000.0000,74902000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Soft Drinks & Non-alcoholic Beverages,56251000.0000,57096000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Specialized Consumer Services,179751000.0000,179518000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Specialized Finance,242985000.0000,243678000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Specialty Chemicals,17282000.0000,17456000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Systems Software,241909000.0000,238395000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Trading Companies & Distributors,22429000.0000,22428000.0000,blank_investment_type,1
+OAKTREE STRATEGIC CREDIT FUND,,non_traded_retail,diversified_direct_lending,Wireless Telecommunication Services,27559000.0000,27702000.0000,blank_investment_type,1
+PALMER SQUARE CAPITAL BDC INC.,PSBD,public_traded,asset_based_specialty_credit,Corporate Bonds,8892453.0000,7929631.0000,typed_only,1
+PALMER SQUARE CAPITAL BDC INC.,PSBD,public_traded,asset_based_specialty_credit,First Lien Senior Secured,1088644221.0000,1014924713.0000,typed_only,1
+PALMER SQUARE CAPITAL BDC INC.,PSBD,public_traded,asset_based_specialty_credit,Total Second Lien Senior Secured,72146972.0000,59868971.0000,typed_only,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Aerospace And Defense,203104000.0000,212795000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Air Freight And Logistics,14059000.0000,13674000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,All Other Industries,81318000.0000,67204000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Auto Components,30493000.0000,30674000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Automobiles,41517000.0000,39994000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Building Products,21152000.0000,20103000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Business Services,152611000.0000,147692000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Capital Equipment,13625000.0000,12397000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Commercial Services And Supplies,62433000.0000,65927000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Construction And Engineering,87455000.0000,91726000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Consulting Services,12737000.0000,12728000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Consumer Products [member],11453000.0000,11547000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Consumer Services,29502000.0000,27911000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Distributors,88616000.0000,94571000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Diversified Consumer Services,124871000.0000,122810000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,"Electronic Equipment, Instruments, and Components",49483000.0000,51275000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Food Products,12651000.0000,12662000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Gaming,14854000.0000,15066000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Government,61335000.0000,62370000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Healthcare Education And Childcare,27976000.0000,28093000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Healthcare Equipment And Supplies,19852000.0000,21858000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Healthcare Sector,150158000.0000,151589000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Healthcare Technology,88972000.0000,91481000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,High Tech Industries,20843000.0000,34205000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Independent Power and Renewable Electricity Producers,14172000.0000,15345000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Internet Software And Services,34478000.0000,34193000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Leisure Products,57965000.0000,56422000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Manufacturing/Basic Industry[Member],31287000.0000,31257000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Marketing Services,14326000.0000,14406000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Media,177221000.0000,176321000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Media Diversified And Production,12512000.0000,12032000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Metals And Mining,14440000.0000,14447000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Personal Products,102259000.0000,98606000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Professional Services,222290000.0000,219021000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Software,19904000.0000,19157000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Technology Sector,104780000.0000,107216000.0000,blank_investment_type,1
+PENNANTPARK FLOATING RATE CAPITAL LTD.,PFLT,public_traded,senior_secured_direct_lending,Total Investments,2226704000.0000,2238775000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Aerospace And Defense,28775000.0000,34791000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Auto Sector,45680000.0000,44618000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Buildings And Real Estate,12523000.0000,12546000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Business Services,158524000.0000,144342000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Chemicals Plastics And Rubber,15284000.0000,12783000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Consulting Services,30000.0000,26000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Consumer Products,53072000.0000,47932000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Consumer Services,19523000.0000,19698000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Distribution,45968000.0000,58221000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Diversified Conglomerate Service,20753000.0000,19734000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Electronics,3441000.0000,6048000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Environmental Services,60167000.0000,27144000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Event Services,536000.0000,643000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Financial Services,75456000.0000,77916000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Gaming,22858000.0000,23183000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Healthcare Education And Childcare,115196000.0000,164480000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,"Home and Office Furnishings, Housewares and Durable Consumer Products",1547000.0000,2037000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Manufacturing Basic Industries,15595000.0000,16191000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Media,20958000.0000,20583000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Other,48742000.0000,42946000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Personal Food And Miscellaneous Services,15859000.0000,19416000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Telecommunications,12519000.0000,13657000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,Total Industry,1002561000.0000,1018420000.0000,blank_investment_type,1
+PENNANTPARK INVESTMENT CORP,PNNT,public_traded,diversified_direct_lending,U S Government Securities,209555000.0000,209485000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Aerospace Sector,,27445000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Automotive Sector,,8033000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Banking,,2227000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Construction Sector,,30120000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Consumer Discretionary Member,,4480000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Consumer Sector,,34340000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Hotel Gaming And Leisure Member,,18314000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Insurance Sector,,48325000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Media Broadcasting Subscription Member,,2010000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Metals Mining Member,,6763000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Real Estate,,46933000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Services Business Member,,48941000.0000,blank_investment_type,1
+PHENIXFIN CORP,PFX,public_traded,specialty_credit,Technology Sector,,17709000.0000,blank_investment_type,1
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Business Services,442491000.0000,448623000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Chemicals Sector,36223000.0000,42042000.0000,typed_only,1
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Communications,51063000.0000,51201000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Education,152730000.0000,106426000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Financial Services Sector,108117000.0000,116181000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Healthcare Sector,276079000.0000,300111000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Hotel Gaming And Leisure,282789000.0000,267476000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Human Resource Support Services,296450000.0000,301765000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Internet Services,595066000.0000,611589000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Manufacturing,39356000.0000,39350000.0000,typed_only,1
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Oil Gas And Consumable Fuels,89934000.0000,92571000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Other,75441000.0000,78138000.0000,typed_only,1
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Pharmaceuticals,84663000.0000,91663000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Retail And Consumer Products,390649000.0000,386891000.0000,typed_only,2
+"SIXTH STREET SPECIALTY LENDING, INC.",TSLX,public_traded,upper_middle_market,Transportation,262529000.0000,268258000.0000,typed_only,2
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Artificial Intelligence And Automation Member,148557000.0000,150223000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Biotechnology,119343000.0000,121015000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Connectivity,78500000.0000,72475000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Construction Technology Member,9444000.0000,1947000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Consumer Products & Services,59153000.0000,62237000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Consumer Products And Services,32959000.0000,33086000.0000,typed_only,11
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Diagnostics And Tools Member,14156000.0000,14309000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Digital Assets Technology and Services,5917000.0000,5917000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Education Technology,26152000.0000,19991000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Finance And Insurance,348136000.0000,365076000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Food and Agriculture Technologies,6419000.0000,14711000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Green Technology,153685000.0000,173367000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Healthcare Technology,137083000.0000,127390000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Human Resource Technology,17220000.0000,11412000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Industrials,2266000.0000,1252000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,"Marketing, Media, and Entertainment",99642000.0000,98515000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Medical Devices,240457000.0000,242014000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Multi Sector Holdings,43890000.0000,54602000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Multi Sector Holdings One,43270000.0000,54016000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Other Healthcare Services,218862000.0000,221332000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Real Estate Technology,139631000.0000,127550000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,SaaS,222706000.0000,222659000.0000,blank_investment_type,1
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Space Technology,166157000.0000,179683000.0000,blank_investment_type,3
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Supply Chain Technology,102225000.0000,96699000.0000,blank_investment_type,2
+TRINITY CAPITAL INC.,TRIN,public_traded,venture_growth_lending,Transportation Technology,82958000.0000,80281000.0000,blank_investment_type,1
